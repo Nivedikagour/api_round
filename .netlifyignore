@@ -1,0 +1,10 @@
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+frontend/src/
+backend/controllers/
+backend/models/
+backend/routes/
+.git/
+.github/
+.vscode/
